@@ -1,4 +1,4 @@
-## Hi, I'm Rıfat 👋
+## Hi, I'm Rıfat <sub><sup>/ɾɯˈfat/</sup></sub> 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1800&color=58A6FF&vCenter=true&width=600&lines=Ohm+sweet+ohm.;Attention+is+all+I+need.;I%27d+tell+you+a+UDP+joke%2C+but+you+might+not+get+it." alt="Ohm sweet ohm. / Attention is all I need. / I'd tell you a UDP joke, but you might not get it." />
 
